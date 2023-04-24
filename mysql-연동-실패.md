@@ -1,10 +1,10 @@
 1. https://www.lfd.uci.edu/~gohlke/pythonlibs/#mysqlclient
 
-해당 주소에 저장된 mysql client 시도 실패
+   해당 주소에 저장된 mysql client 시도 실패
 
 2. https://hongjuzzang.github.io/howto/install_mysql_ubuntu/
 
-해당 주소의 방법 대로 우분투 환경에서 진행 실패
+   해당 주소의 방법 대로 우분투 환경에서 진행 실패
 
 3. ec2 / docker 환경에서 각각 독립적으로 진행했으나 연결이 되지 않음 (실패)
 
